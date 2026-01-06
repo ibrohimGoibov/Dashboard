@@ -9,7 +9,10 @@ type Inputs = {
   level: string | number
 }
 
+
 const Dashboard = () => {
+console.log("1");
+
   const bears = useBearStore((state: any) => state.bears)
   const increasePopulation = useBearStore((state: any) => state.increasePopulation)
   const data = useBearStore((state: any) => state.data)

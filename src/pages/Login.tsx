@@ -6,7 +6,7 @@ const Login = () => {
   const login = useBearStore((state:any) => state.login)
   const isLoggedIn = useBearStore((state:any) => state.isLoggedIn)
   const [name, setName] = useState("")
-
+console.log("3");
   if (isLoggedIn) {
     return <Navigate to="/dash" replace />
   }

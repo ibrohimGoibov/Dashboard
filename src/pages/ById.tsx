@@ -1,6 +1,6 @@
 import axios from 'axios';
 import { useEffect, useState } from 'react'
-import { useParams } from 'react-router-dom';
+import { Link, useParams } from 'react-router-dom';
 
 const ById = () => {
     const {id} = useParams();
@@ -18,6 +18,7 @@ const ById = () => {
     useEffect(() => {
         getById()
     }, [id])
+console.log("2");
   return (
     <div>
         <div className="min-h-screen flex items-center justify-center">
@@ -35,6 +36,7 @@ const ById = () => {
       <span>Level</span>
       <span className="font-medium">{data.level}</span>
     </div>
+    <Link className='text-center' to={'/dash'}>Go back</Link>
   </div>
 </div>
     </div>

@@ -6,7 +6,8 @@ import { Switch } from "antd"
 const Layout = () => {
   const { pathname } = useLocation()
   const { theme, toggleTheme } = useContext(ThemeContext)
-
+console.log("5");
+ 
   const linkClass = (path: string) =>
     `px-4 py-2 rounded-lg transition ${
       pathname === path
